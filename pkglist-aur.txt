@@ -1,0 +1,17 @@
+ai.storyteller.cadcraft
+ai.storyteller.deckcraft
+ai.storyteller.filmcraft
+ai.storyteller.lightcraft
+android-studio
+apple_cursor
+artcraft-launcher
+catppuccin-cursors-mocha
+localsend-bin
+nvibrant-bin
+pam-fprint-grosshack
+phinger-cursors
+pipes.sh
+sklauncher-bin
+ttf-fraunces-variable
+voxtype-bin
+yay-bin

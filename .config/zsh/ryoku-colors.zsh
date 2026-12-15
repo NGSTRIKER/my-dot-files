@@ -1,0 +1,28 @@
+# Ryoku palette for Zsh. Rendered by the theme daemon; do not edit.
+
+ZSH_AUTOSUGGEST_HIGHLIGHT_STYLE='fg=#c6c6c6'
+if (( ${+parameters[ZSH_HIGHLIGHT_STYLES]} )); then
+  ZSH_HIGHLIGHT_STYLES[default]='fg=#e3e3e3'
+  ZSH_HIGHLIGHT_STYLES[command]='fg=#c6c6c6'
+  ZSH_HIGHLIGHT_STYLES[hashed-command]='fg=#c6c6c6'
+  ZSH_HIGHLIGHT_STYLES[builtin]='fg=#c6c6c6'
+  ZSH_HIGHLIGHT_STYLES[function]='fg=#c6c6c6'
+  ZSH_HIGHLIGHT_STYLES[alias]='fg=#c6c6c6'
+  ZSH_HIGHLIGHT_STYLES[suffix-alias]='fg=#c6c6c6'
+  ZSH_HIGHLIGHT_STYLES[global-alias]='fg=#c6c6c6'
+  ZSH_HIGHLIGHT_STYLES[reserved-word]='fg=#c7c7c7'
+  ZSH_HIGHLIGHT_STYLES[precommand]='fg=#c7c7c7'
+  ZSH_HIGHLIGHT_STYLES[commandseparator]='fg=#c7c7c7'
+  ZSH_HIGHLIGHT_STYLES[single-hyphen-option]='fg=#c6c6c6'
+  ZSH_HIGHLIGHT_STYLES[double-hyphen-option]='fg=#c6c6c6'
+  ZSH_HIGHLIGHT_STYLES[single-quoted-argument]='fg=#c6c6c6'
+  ZSH_HIGHLIGHT_STYLES[double-quoted-argument]='fg=#c6c6c6'
+  ZSH_HIGHLIGHT_STYLES[dollar-quoted-argument]='fg=#c6c6c6'
+  ZSH_HIGHLIGHT_STYLES[redirection]='fg=#c6c6c6'
+  ZSH_HIGHLIGHT_STYLES[named-fd]='fg=#c6c6c6'
+  ZSH_HIGHLIGHT_STYLES[numeric-fd]='fg=#c6c6c6'
+  ZSH_HIGHLIGHT_STYLES[globbing]='fg=#c7c7c7'
+  ZSH_HIGHLIGHT_STYLES[history-expansion]='fg=#c7c7c7'
+  ZSH_HIGHLIGHT_STYLES[comment]='fg=#c6c6c6'
+  ZSH_HIGHLIGHT_STYLES[unknown-token]='fg=#c7c7c7'
+fi

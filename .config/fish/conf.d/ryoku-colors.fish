@@ -5,35 +5,36 @@
 # still wins.
 
 # Syntax highlighting.
-set -g fish_color_normal ede1d4
-set -g fish_color_command f2be6e
-set -g fish_color_keyword b6cea3
-set -g fish_color_quote dcc3a1
-set -g fish_color_redirection d2c4b4
-set -g fish_color_end b6cea3
-set -g fish_color_error ffb4ab
-set -g fish_color_param ede1d4
-set -g fish_color_comment d2c4b4
-set -g fish_color_selection --background=614000
-set -g fish_color_operator b6cea3
-set -g fish_color_escape dcc3a1
-set -g fish_color_autosuggestion d2c4b4
-set -g fish_color_cancel ffb4ab
-set -g fish_color_search_match --background=614000
+set -g fish_color_normal e3e3e3
+set -g fish_color_command c6c6c6
+set -g fish_color_keyword c7c7c7
+set -g fish_color_quote c6c6c6
+set -g fish_color_redirection c6c6c6
+set -g fish_color_end c7c7c7
+set -g fish_color_error c7c7c7
+set -g fish_color_param e3e3e3
+set -g fish_color_option c6c6c6
+set -g fish_color_comment c6c6c6
+set -g fish_color_selection --background=474747
+set -g fish_color_operator c7c7c7
+set -g fish_color_escape c6c6c6
+set -g fish_color_autosuggestion c6c6c6
+set -g fish_color_cancel c7c7c7
+set -g fish_color_search_match --background=474747
 set -g fish_color_valid_path --underline
 
 # Completion pager.
-set -g fish_pager_color_progress d2c4b4
-set -g fish_pager_color_prefix f2be6e
-set -g fish_pager_color_completion ede1d4
-set -g fish_pager_color_description d2c4b4
-set -g fish_pager_color_selected_background --background=614000
+set -g fish_pager_color_progress c6c6c6
+set -g fish_pager_color_prefix c6c6c6
+set -g fish_pager_color_completion e3e3e3
+set -g fish_pager_color_description c6c6c6
+set -g fish_pager_color_selected_background --background=474747
 
 # fzf takes the same palette, so Ctrl-R and Ctrl-T match the terminal they open
 # in. Appended to whatever options are already set rather than replacing them.
 set -gx FZF_DEFAULT_OPTS "$FZF_DEFAULT_OPTS \
---color=fg:#ede1d4,bg:-1,hl:#f2be6e \
---color=fg+:#ede1d4,bg+:#614000,hl+:#f2be6e \
---color=info:#dcc3a1,prompt:#f2be6e,pointer:#b6cea3 \
---color=marker:#b6cea3,spinner:#dcc3a1,header:#d2c4b4 \
---color=border:#4f4539"
+--color=fg:#e3e3e3,bg:-1,hl:#c6c6c6 \
+--color=fg+:#e3e3e3,bg+:#474747,hl+:#c6c6c6 \
+--color=info:#c6c6c6,prompt:#c6c6c6,pointer:#c7c7c7 \
+--color=marker:#c7c7c7,spinner:#c6c6c6,header:#c6c6c6 \
+--color=border:#474747"

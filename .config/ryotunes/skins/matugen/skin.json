@@ -10,24 +10,24 @@
   "default": "dark",
   "modes": {
     "dark": {
-      "paper": "#18130b",
-      "paperLift": "#201b13",
-      "ink": "#ede1d4",
-      "inkDim": "#d2c4b4",
-      "bone": "#ede1d4",
-      "inkOnBone": "#362f27",
-      "sun": "#f2be6e",
-      "alert": "#ffb4ab"
+      "paper": "#131313",
+      "paperLift": "#1b1b1b",
+      "ink": "#e3e3e3",
+      "inkDim": "#c6c6c6",
+      "bone": "#e3e3e3",
+      "inkOnBone": "#303030",
+      "sun": "#c6c6c6",
+      "alert": "#c7c7c7"
     },
     "light": {
-      "paper": "#18130b",
-      "paperLift": "#201b13",
-      "ink": "#ede1d4",
-      "inkDim": "#d2c4b4",
-      "bone": "#ede1d4",
-      "inkOnBone": "#362f27",
-      "sun": "#f2be6e",
-      "alert": "#ffb4ab"
+      "paper": "#f9f9f9",
+      "paperLift": "#f4f4f4",
+      "ink": "#1b1b1b",
+      "inkDim": "#474747",
+      "bone": "#303030",
+      "inkOnBone": "#f1f1f1",
+      "sun": "#5e5e5e",
+      "alert": "#5e5e5e"
     }
   },
   "type": { "display": "Fraunces", "ui": "Space Grotesk", "mono": "SpaceMono Nerd Font" },

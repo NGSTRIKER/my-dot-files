@@ -25,17 +25,19 @@ hl.animation({ leaf = "layers", enabled = true, speed = 4.0, bezier = "ryokuRice
 
 hl.animation({ leaf = "workspaces", enabled = true, speed = 4.0, bezier = "ryokuRiceEase", style = "fade" })
 
-hl.window_rule({ name = "ryoku-app-1", match = { class = "kitty" }, opacity = 0.8382 })
+hl.window_rule({ name = "ryoku-app-1", match = { class = "kitty" }, opacity = 0.8382, no_blur = false })
 local function ryoku_plugin_loaded(name)
   for _, p in ipairs(hl.get_loaded_plugins()) do
-    if p.name == name then return true end
+    if p.name == name then
+      return not tostring(p.description or ""):find("^Paused")
+    end
   end
   return false
 end
 
 do
   local ok, err = pcall(function()
-    hl.plugin.load(os.getenv("HOME") .. "/.local/lib/hyprland/plugins/dynamic-cursors.so")
+    hl.plugin.load("/home/nameless/.local/lib/hyprland/plugins/dynamic-cursors.so")
     if ryoku_plugin_loaded("dynamic-cursors") then
       hl.config({ plugin = { dynamic_cursors = { enabled = true, mode = "stretch", shake = { enabled = true, base = 4.0 } } } })
     end
@@ -47,7 +49,7 @@ end
 
 do
   local ok, err = pcall(function()
-    hl.plugin.load(os.getenv("HOME") .. "/.local/lib/hyprland/plugins/hyprfocus.so")
+    hl.plugin.load("/home/nameless/.local/lib/hyprland/plugins/hyprfocus.so")
     if ryoku_plugin_loaded("hyprfocus") then
       hl.config({ plugin = { hyprfocus = { enable = true, keyboard_focus_animation = "shrink", mouse_focus_animation = "none", fade_opacity = 0.8, shrink_percentage = 0.95, slide_height = 20.0 } } })
     end
@@ -59,7 +61,7 @@ end
 
 do
   local ok, err = pcall(function()
-    hl.plugin.load(os.getenv("HOME") .. "/.local/lib/hyprland/plugins/keysounds.so")
+    hl.plugin.load("/home/nameless/.local/lib/hyprland/plugins/keysounds.so")
     if ryoku_plugin_loaded("keysounds") then
       hl.config({ plugin = { keysounds = { enabled = true, profile = "holy-panda", volume = 0.6, release = true } } })
     end
@@ -71,7 +73,7 @@ end
 
 do
   local ok, err = pcall(function()
-    hl.plugin.load(os.getenv("HOME") .. "/.local/lib/hyprland/plugins/borders-plus-plus.so")
+    hl.plugin.load("/home/nameless/.local/lib/hyprland/plugins/borders-plus-plus.so")
     if ryoku_plugin_loaded("borders-plus-plus") then
       hl.config({ plugin = { borders_plus_plus = { add_borders = 1, natural_rounding = true, col = { border_1 = "rgb(FFFFFF)" }, border_size_1 = 1 } } })
     end

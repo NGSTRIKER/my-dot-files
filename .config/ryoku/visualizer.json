@@ -45,7 +45,7 @@
     "bloom": 1,
     "color": "#cdd6f4",
     "color2": "#cdd6f4",
-    "enabled": true,
+    "enabled": false,
     "extras": [
         {
             "angle": 6.786661141071171,

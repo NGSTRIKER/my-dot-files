@@ -1,67 +1,67 @@
 # Ryoku palette -> Alacritty. Rendered by matugen; do not edit.
 
 [colors.primary]
-background = '#18130b'
-foreground = '#ede1d4'
+background = '#131313'
+foreground = '#e3e3e3'
 
 [colors.cursor]
-text = '#18130b'
-cursor = '#ede1d4'
+text = '#131313'
+cursor = '#e3e3e3'
 
 [colors.vi_mode_cursor]
-text = '#18130b'
-cursor = '#f2be6e'
+text = '#131313'
+cursor = '#c6c6c6'
 
 [colors.selection]
-text = '#18130b'
-background = '#f2be6e'
+text = '#131313'
+background = '#c6c6c6'
 
 [colors.search.matches]
-foreground = '#18130b'
-background = '#b6cea3'
+foreground = '#131313'
+background = '#c7c7c7'
 
 [colors.search.focused_match]
-foreground = '#18130b'
-background = '#f2be6e'
+foreground = '#131313'
+background = '#c6c6c6'
 
 [colors.footer_bar]
-foreground = '#ede1d4'
-background = '#241f17'
+foreground = '#e3e3e3'
+background = '#1f1f1f'
 
 [colors.hints.start]
-foreground = '#18130b'
-background = '#b6cea3'
+foreground = '#131313'
+background = '#c7c7c7'
 
 [colors.hints.end]
-foreground = '#18130b'
-background = '#b6cea3'
+foreground = '#131313'
+background = '#c7c7c7'
 
 [colors.normal]
-black = '#18130b'
-red = '#ffb4ab'
-green = '#f2be6e'
-yellow = '#b6cea3'
-blue = '#dcc3a1'
-magenta = '#f2be6e'
-cyan = '#b6cea3'
-white = '#ede1d4'
+black = '#131313'
+red = '#c7c7c7'
+green = '#c6c6c6'
+yellow = '#c7c7c7'
+blue = '#c6c6c6'
+magenta = '#c6c6c6'
+cyan = '#c7c7c7'
+white = '#e3e3e3'
 
 [colors.bright]
-black = '#9b8f80'
-red = '#ffb4ab'
-green = '#f2be6e'
-yellow = '#b6cea3'
-blue = '#dcc3a1'
-magenta = '#f2be6e'
-cyan = '#9b8f80'
-white = '#ffddb0'
+black = '#909090'
+red = '#c7c7c7'
+green = '#c6c6c6'
+yellow = '#c7c7c7'
+blue = '#c6c6c6'
+magenta = '#c6c6c6'
+cyan = '#909090'
+white = '#e2e2e2'
 
 [colors.dim]
-black = '#18130b'
-red = '#ffb4ab'
-green = '#f2be6e'
-yellow = '#b6cea3'
-blue = '#dcc3a1'
-magenta = '#f2be6e'
-cyan = '#b6cea3'
-white = '#ede1d4'
+black = '#131313'
+red = '#c7c7c7'
+green = '#c6c6c6'
+yellow = '#c7c7c7'
+blue = '#c6c6c6'
+magenta = '#c6c6c6'
+cyan = '#c7c7c7'
+white = '#e3e3e3'

@@ -7,7 +7,7 @@
       "gridColumns": 6,
       "gridLayout": "cylinder",
       "gridRows": 4,
-      "lastAppliedKey": "a_painting_of_a_man_with_a_face_on_his_head",
+      "lastAppliedKey": "a_mountain_with_snow_on_it",
       "sliceEdgeTilt": 0,
       "sliceParallax": false,
       "sliceShadows": true,
@@ -186,7 +186,7 @@
   },
   "theme": {
     "policy": "fixed",
-    "staticTheme": "Nord Dark"
+    "staticTheme": "Tokyo Night"
   },
   "transition": {
     "durationMs": 900,

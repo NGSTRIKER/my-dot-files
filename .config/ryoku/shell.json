@@ -7,7 +7,7 @@
       "y": 0.25671984265734266
     }
   },
-  "barStyle": "qsbar",
+  "barStyle": "orpheus",
   "bars": {
     "bottom_bar": {
       "center_widgets": [],
@@ -115,8 +115,8 @@
   "deckFrostEnabled": true,
   "designs": {
     "notification": "tegami",
-    "osd": "ito",
-    "sidebar": "ryoku"
+    "osd": "island",
+    "sidebar": "byobu"
   },
   "dock": {
     "autohide": true,
@@ -321,6 +321,29 @@
   "frameEnabled": true,
   "frameOpacity": 1,
   "frameThickness": 2,
+  "gamebar": {
+    "damping": 0.58,
+    "dim": 0.62,
+    "enabled": true,
+    "fade": 200,
+    "gridAlpha": 0.28,
+    "gridStep": 48,
+    "guideGrid": true,
+    "mass": 1,
+    "radius": 14,
+    "scale": 1,
+    "snap": true,
+    "snapGrid": 24,
+    "snapReach": 9,
+    "spring": 3.2,
+    "voiceAvatarSize": 52,
+    "voiceAvatars": 8,
+    "voiceBgOpacity": 0.72,
+    "voiceControls": true,
+    "voiceDim": true,
+    "voiceDimOpacity": 0.5,
+    "voiceNames": true
+  },
   "general": {
     "clock_format_24_h": false,
     "temperature_unit": "Metric",
@@ -1050,7 +1073,7 @@
           "contentWidth": 330,
           "cornerRadius": -1,
           "dateSize": 12,
-          "dateText": "7.12 \u2013 8.31",
+          "dateText": "7.12 – 8.31",
           "detailColor": "#D0B996",
           "detailOpacity": 72,
           "dim": 10,
@@ -1074,7 +1097,7 @@
           "primaryColumns": 2,
           "primaryOpacity": 100,
           "primarySize": 72,
-          "primaryText": "\u590f\u306e\u8a18\u61b6",
+          "primaryText": "夏の記憶",
           "primaryWeight": 500,
           "rotateLatin": false,
           "ruleColor": "#C18A53",
@@ -1083,14 +1106,14 @@
           "sealColor": "#A64B39",
           "sealFillOpacity": 0,
           "sealOpacity": 100,
-          "sealText": "\u7279\u5225\u5c55",
+          "sealText": "特別展",
           "secondaryColor": "#CDB48D",
           "secondaryColumns": 2,
           "secondaryFontFamily": "",
           "secondaryLetterSpacing": 1,
           "secondaryOpacity": 78,
           "secondarySize": 18,
-          "secondaryText": "\u6f6e\u98a8\u3068\u3001\u3042\u306e\u5b50\u3068\u3001\u7d42\u308f\u3089\u306a\u3044\u590f",
+          "secondaryText": "潮風と、あの子と、終わらない夏",
           "secondaryWeight": 400,
           "shadowStrength": 35,
           "showBackground": false,
@@ -2407,13 +2430,13 @@
         "fileUploadApiEndpoint": "https://0x0.st",
         "fileUploadApiFallback": "https://litterbox.catbox.moe/resources/internals/api.php",
         "fileUploadApiFallback2": "https://catbox.moe/user/api.php",
-        "imageSearchEngineBaseUrl": "https://yandex.com/images/search?rpt=imageview&url=",
+        "imageSearchEngineBaseUrl": "https://yandex.com/images/search?rpt=imageview\u0026url=",
         "useCircleSelection": false
       },
       "nonAppResultDelay": 30,
       "prefix": {
         "action": "/",
-        "app": ">",
+        "app": "\u003e",
         "clipboard": ";",
         "emojis": ":",
         "math": "=",
@@ -2992,6 +3015,7 @@
       "temp",
       "net"
     ],
+    "voiceWeather": false,
     "wavy": true,
     "workspaceStyle": "dots"
   },
@@ -3066,6 +3090,25 @@
     },
     "general": {
       "language": "en",
+      "location": {
+        "asn": "AS24560",
+        "city": "",
+        "country_code": "",
+        "country_name": "",
+        "currency": "",
+        "ip": "",
+        "languages": "",
+        "latitude": 0,
+        "longitude": 0,
+        "org": "",
+        "postal": "",
+        "region": "",
+        "region_code": "",
+        "source": "ipapi.co",
+        "timezone": "",
+        "updated_at": 0,
+        "utc_offset": ""
+      },
       "muteSfx": false,
       "quickactions": true,
       "screenshotCaptureOnRelease": false,
